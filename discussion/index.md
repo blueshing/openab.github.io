@@ -5,7 +5,16 @@ layout: default
 
 # Discussion
 
-Discussion regarding the OpenAB initiative is conducted via the [OpenAB Google Group](https://groups.google.com/forum/#!forum/openab). To receive notifications and participate in the group then please ensure that you join and set any membership settings.
+Discussion regarding the OpenAB initiative is conducted via the [OpenAB Google Group](https://groups.google.com/forum/#!forum/openab).
+
+Use the discussion channels for:
+
+- early feedback on benchmark ideas
+- questions about model scope or validation
+- coordination around reference implementations
+- general community discussion
+
+For concrete content updates to this site, benchmark text changes, or new implementation links, a GitHub pull request is the preferred path because it keeps review public and traceable.
 
 # Embedded Group View
 

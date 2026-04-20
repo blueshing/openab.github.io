@@ -5,14 +5,35 @@ layout: default
 
 # About
 
-The purpose of the OpenAB initiative is to;
+OpenAB exists to make benchmarking in multi-agent simulation more rigorous, more transparent, and more reusable.
 
-1. Discuss the purpose and rationale behind benchmarking of multi agent models for parallel and distributed systems
-2. Understand and share existing benchmark models following a set of community driven rules to ensure a high standard.
-3. Propose and agree on potential models for understanding scaling of different aspects of multi agent models (beyond just population sizes).
-4. Propose and agree of processes and methodologies for benchmarking multi-agent models.
+## Mission
 
-The outcome of the initiative is hoped to be;
+The project brings together researchers and practitioners who want benchmark work to be more than isolated performance charts. A useful benchmark should include:
 
-1. A set of reference benchmark models and published set of procedures to be used when exploring performance oriented simulation or model implementation on parallel and distributed systems.
-2. A published set of benchmark results for a wide range of reference models in a range of supported simulators to give insight to model designers about the suitability of simulators and computer architectures.
+1. a model that is clearly specified
+2. a reference implementation that others can inspect and reproduce
+3. a validation approach that checks correctness, not just speed
+4. an agreed benchmarking procedure so results can be interpreted fairly
+
+## Objectives
+
+OpenAB aims to:
+
+1. maintain a public catalogue of benchmark models relevant to parallel and distributed agent-based simulation
+2. encourage multiple implementations of the same model across different simulators and runtimes
+3. document scaling dimensions beyond population size alone
+4. publish benchmark procedures and results that others can reproduce and critique
+5. create a community review process so benchmark proposals improve through collaboration rather than private interpretation
+
+## What success looks like
+
+The long-term output of OpenAB is a shared benchmark commons:
+
+- accepted benchmark specifications
+- public reference implementations
+- reproducible benchmark reports
+- comparative evidence across simulators and hardware platforms
+- governance and review practices that keep the benchmark set trustworthy
+
+In short: OpenAB is not just a website. It is the public documentation layer for an open benchmarking process.

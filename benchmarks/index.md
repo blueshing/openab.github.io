@@ -5,37 +5,49 @@ layout: default
 
 # Benchmarks
 
-The benchmarks section of the website is divided into sections on simulators, models and papers. 
+The benchmark section is organised around three connected resources:
 
-# Benchmark Submission
+- **Models**: benchmark specifications and their current review state
+- **Simulators**: platforms suitable for reference implementations and comparative runs
+- **Papers**: background literature, methodology, and benchmark-related publications
 
-Submission of benchmark models is in two stages. Initial submission is less stringent than acceptance. It is encouraged to submit models early to engage in discussion with members of the community. It is expected that model acceptance will be the result of collaborative working to achieve the qualifying conditions of reference implementations and multi simulator benchmarking.
+## Benchmark submission lifecycle
 
-# First Stage Submission
+OpenAB treats benchmark design as a staged process. Early submission is encouraged because discussion and review usually improve the specification.
 
-In order to submit a benchmark model then please contact a chair or co-chair or directly submit a pull request via Github. In order to submit a model the following must be 
+### Stage 1: proposal / under submission
 
-1) The model must be describable in high level description using text, equations or diagrams. It must be possible for the implementation of this model to be repeated by a reviewer.
-2) The model must have a reference implementation at the time of submission. Before the next stage proposers of model will need to coordinate or provide a second reference implementation in another simulator. Any reference implementations must be available publicly. The licence does not matter as long as the community is free to implement the model and use outputs for non commercial purposes.
-3) A description of how to statistically validate the model must be given so that reference implementations can be validated.
-4) A textural description must identify which of the four scalability metrics are feasible within the model and propose how these can be scaled. E.g. Which parameters or model behaviours to vary and how.
+To submit a benchmark model, contact the maintainers or open a GitHub pull request with the specification material.
 
-# Second Stage Submission for Acceptance
+At minimum, a proposed model should include:
 
-All conditions for first stage acceptance must be met. Additionally;
-1) The model must be peer reviewed by at least three active members of the OpenAB committee. Comments will be considered by the Chair and co-chairs in deeming the appropriateness of acceptance.
-2) The model must have a reference implementation in at least 2 simulators.
-3) Each reference simulation should be benchmarked and documented for publication on the website.
+1. a high-level model description using text, equations, diagrams, or equivalent formal description
+2. enough detail for a reviewer to reproduce the intended model behaviour
+3. at least one public reference implementation
+4. a validation strategy explaining how implementations can be checked for correctness
+5. a description of the scaling dimensions the benchmark is intended to explore
 
-# Submission of a reference implementation of an existing benchmark
+The goal of this stage is not perfection. The goal is to make the model concrete enough for community review and multi-simulator adoption.
 
-In order to submit a new implementation of a benchmark model please contact a chair or co-chair or directly submit a pull request via Github. Your submission should include;
+### Stage 2: acceptance
 
-1) The implementation code of the model. 
-2) Documentation for how to execute your implementation in the given simulator or environment.
-3) Benchmarking results for your implementation for publication on the website.
+For a model to be accepted as an OpenAB benchmark, it should satisfy the proposal requirements and additionally provide:
 
+1. peer review by active OpenAB members
+2. reference implementations in at least two simulators or execution environments
+3. benchmark documentation and results suitable for publication on this site
 
-# Submission via Github
+## Submitting a new implementation for an existing benchmark
 
-Details to follow...
+If you are contributing a new implementation of an existing benchmark, include:
+
+1. the implementation source code
+2. instructions for building and running it
+3. validation notes or evidence that the implementation matches the specification
+4. benchmark results in a form that can be reviewed and published
+
+## Preferred contribution path
+
+The most practical workflow for updates is via GitHub pull request so that model text, implementation links, and benchmark notes can be reviewed in public.
+
+If you are unsure where your contribution fits, start by opening an issue or contacting the maintainers.
